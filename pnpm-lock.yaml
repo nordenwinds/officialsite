@@ -19,16 +19,16 @@ importers:
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
-        version: 24.19.4
+        version: 24.19.5
       contentful-cli:
         specifier: ^4.0.0
-        version: 4.0.14(@types/node@24.19.4)
+        version: 4.0.14(@types/node@24.19.5)
       contentful-management:
         specifier: ^11.50.1
         version: 11.76.0
       contentful-migration:
         specifier: ^5.0.0
-        version: 5.1.1(@types/node@24.19.4)
+        version: 5.1.1(@types/node@24.19.5)
       typescript:
         specifier: ^5.7.3
         version: 5.9.3
@@ -1531,11 +1531,8 @@ packages:
   '@types/node@18.19.130':
     resolution: {integrity: sha512-GRaXQx6jGfL8sKfaIDD6OupbIHBr9jv7Jnaml9tB7l4v068PAOXqfcujMMo5PhbIs6ggR1XODELqahT2R8v0fg==}
 
-  '@types/node@24.19.4':
-    resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
-
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@24.19.5':
+    resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
@@ -5530,12 +5527,12 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@inquirer/external-editor@1.0.3(@types/node@24.19.4)':
+  '@inquirer/external-editor@1.0.3(@types/node@24.19.5)':
     dependencies:
       chardet: 2.2.0
       iconv-lite: 0.7.3
     optionalDependencies:
-      '@types/node': 24.19.4
+      '@types/node': 24.19.5
 
   '@isaacs/fs-minipass@4.0.1':
     dependencies:
@@ -5921,7 +5918,7 @@ snapshots:
   '@slack/webhook@7.2.0':
     dependencies:
       '@slack/types': 2.22.0
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@types/retry': 0.12.0
       axios: 1.18.1
       p-retry: 4.6.2
@@ -6057,13 +6054,9 @@ snapshots:
     dependencies:
       undici-types: 5.26.5
 
-  '@types/node@24.19.4':
+  '@types/node@24.19.5':
     dependencies:
       undici-types: 7.24.6
-
-  '@types/node@26.6.11':
-    dependencies:
-      undici-types: 8.9.0
 
   '@types/node@26.6.12':
     dependencies:
@@ -6073,7 +6066,7 @@ snapshots:
 
   '@types/sax@1.2.7':
     dependencies:
-      '@types/node': 24.19.4
+      '@types/node': 26.6.12
 
   '@types/unist@2.0.11': {}
 
@@ -6805,7 +6798,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  contentful-cli@4.0.14(@types/node@24.19.4):
+  contentful-cli@4.0.14(@types/node@24.19.5):
     dependencies:
       '@contentful/app-action-utils': 1.4.1
       ast-types: 0.16.3
@@ -6821,14 +6814,14 @@ snapshots:
       contentful-export: 8.5.1
       contentful-import: 10.6.0
       contentful-management: 12.20.0
-      contentful-migration: 5.1.1(@types/node@24.19.4)
+      contentful-migration: 5.1.1(@types/node@24.19.5)
       emojic: 1.1.18
       execa: 5.1.1
       figlet: 1.12.0
       find-up: 5.0.0
       https-proxy-agent: 7.0.6(supports-color@10.2.2)
-      inquirer: 8.2.7(@types/node@24.19.4)
-      inquirer-autocomplete-prompt: 2.0.1(inquirer@8.2.7(@types/node@24.19.4))
+      inquirer: 8.2.7(@types/node@24.19.5)
+      inquirer-autocomplete-prompt: 2.0.1(inquirer@8.2.7(@types/node@24.19.5))
       inquirer-select-directory: 1.2.0
       listr: 0.14.3
       lodash: 4.18.1
@@ -6973,7 +6966,7 @@ snapshots:
       - debug
       - supports-color
 
-  contentful-migration@5.1.1(@types/node@24.19.4):
+  contentful-migration@5.1.1(@types/node@24.19.5):
     dependencies:
       '@hapi/hoek': 11.0.7
       axios: 1.20.0
@@ -6984,7 +6977,7 @@ snapshots:
       contentful-management: 12.19.0
       didyoumean2: 7.0.4
       https-proxy-agent: 5.0.1
-      inquirer: 8.2.7(@types/node@24.19.4)
+      inquirer: 8.2.7(@types/node@24.19.5)
       joi: 17.13.8
       kind-of: 6.0.3
       listr2: 3.14.0
@@ -7745,11 +7738,11 @@ snapshots:
 
   inline-style-parser@0.2.7: {}
 
-  inquirer-autocomplete-prompt@2.0.1(inquirer@8.2.7(@types/node@24.19.4)):
+  inquirer-autocomplete-prompt@2.0.1(inquirer@8.2.7(@types/node@24.19.5)):
     dependencies:
       ansi-escapes: 4.3.2
       figures: 3.2.0
-      inquirer: 8.2.7(@types/node@24.19.4)
+      inquirer: 8.2.7(@types/node@24.19.5)
       picocolors: 1.1.1
       run-async: 2.4.1
       rxjs: 7.8.2
@@ -7779,9 +7772,9 @@ snapshots:
       strip-ansi: 3.0.1
       through: 2.3.8
 
-  inquirer@8.2.7(@types/node@24.19.4):
+  inquirer@8.2.7(@types/node@24.19.5):
     dependencies:
-      '@inquirer/external-editor': 1.0.3(@types/node@24.19.4)
+      '@inquirer/external-editor': 1.0.3(@types/node@24.19.5)
       ansi-escapes: 4.3.2
       chalk: 4.1.2
       cli-cursor: 3.1.0
@@ -8901,7 +8894,7 @@ snapshots:
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
       '@protobufjs/utf8': 1.1.0
-      '@types/node': 24.19.4
+      '@types/node': 26.6.12
       long: 5.3.2
 
   proxy-from-env@2.1.0: {}
@@ -9290,7 +9283,7 @@ snapshots:
 
   sitemap@10.0.0:
     dependencies:
-      '@types/node': 24.19.4
+      '@types/node': 26.6.12
       '@types/sax': 1.2.7
       sax: 1.6.1
 
