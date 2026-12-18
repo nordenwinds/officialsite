@@ -92,13 +92,13 @@ importers:
         version: 1.11.0(@emnapi/runtime@1.11.3)(typescript@5.9.3)
       '@contentful/rich-text-html-renderer':
         specifier: ^17.0.0
-        version: 17.2.3
+        version: 17.3.0
       '@contentful/rich-text-plain-text-renderer':
         specifier: ^17.0.0
-        version: 17.2.1
+        version: 17.2.2
       '@contentful/rich-text-types':
         specifier: ^17.0.0
-        version: 17.2.7
+        version: 17.3.0
       '@fontsource/noto-sans-jp':
         specifier: ^5.1.1
         version: 5.3.2
@@ -576,20 +576,20 @@ packages:
   '@contentful/content-source-maps@0.12.3':
     resolution: {integrity: sha512-HzimXvs48eg+tjWtDuOIZzjbSYxfC8CLMZaTwzPqF6wW0TM5KoQIfDJZrGlnpGrZ66lXvyEc5nuYCa58ow8C7g==}
 
-  '@contentful/rich-text-html-renderer@17.2.3':
-    resolution: {integrity: sha512-n1KnEVm1P4ZGFII6X9DLCgiNkysuuOK9cT1PzG0UYka+kFEaKj5KNdF+VuF3g04wSas1y3Su7SbAUC0ICqOhFw==}
+  '@contentful/rich-text-html-renderer@17.3.0':
+    resolution: {integrity: sha512-JJ9FhLXTypzvuFnkNT6ss/BgaOvfRQ7IkqRAvbYqzze0HaJD8aOJ89PEfWKkMaDtkFLN4P842xRMaZtO3tTiDA==}
     engines: {node: '>=20.0.0'}
 
-  '@contentful/rich-text-plain-text-renderer@17.2.1':
-    resolution: {integrity: sha512-GsuDPOs1dR3VOW3dWFzMqdXKrwceCSusKIttHMjGKM6yNUkf5MSOOsWR/MIUVxbFyFeAqEFMZ4LSDkeFvzL8Cg==}
+  '@contentful/rich-text-plain-text-renderer@17.2.2':
+    resolution: {integrity: sha512-zld6TSuRs+ipJ4eA1a37iPoAXXOKhaTeJdVjCltrRQ3acHfB4EfLrsdZI3qFz5fCaPzeaCwnRLEt5ykxI5KAgQ==}
     engines: {node: '>=20.0.0'}
 
   '@contentful/rich-text-types@16.8.5':
     resolution: {integrity: sha512-q18RJuJCOuYveGiCIjE5xLCQc5lZ3L2Qgxrlg/H2YEobDFqdtmklazRi1XwEWaK3tMg6yVXBzKKkQfLB4qW14A==}
     engines: {node: '>=6.0.0'}
 
-  '@contentful/rich-text-types@17.2.7':
-    resolution: {integrity: sha512-aIdozk8vk5gsYcallOrwEiL6+GSlMXZorDOmiVELfpbVaXMJPJPlf2CBw3LUzviAqCw0UPQcKHHCwG7SdY7u5w==}
+  '@contentful/rich-text-types@17.3.0':
+    resolution: {integrity: sha512-T9XL3iaoevHmw09oCsXdVW5ORUK2DWj4wQXiLoqi37lzelnmidMSUo4DQ4D9FfSG0i9uBzhGAjTRWcv9KXklKg==}
     engines: {node: '>=20.0.0'}
 
   '@cspotcode/source-map-support@0.8.1':
@@ -5232,17 +5232,17 @@ snapshots:
       '@vercel/stega': 1.1.0
       json-pointer: 0.6.2
 
-  '@contentful/rich-text-html-renderer@17.2.3':
+  '@contentful/rich-text-html-renderer@17.3.0':
     dependencies:
-      '@contentful/rich-text-types': 17.2.7
+      '@contentful/rich-text-types': 17.3.0
 
-  '@contentful/rich-text-plain-text-renderer@17.2.1':
+  '@contentful/rich-text-plain-text-renderer@17.2.2':
     dependencies:
-      '@contentful/rich-text-types': 17.2.7
+      '@contentful/rich-text-types': 17.3.0
 
   '@contentful/rich-text-types@16.8.5': {}
 
-  '@contentful/rich-text-types@17.2.7': {}
+  '@contentful/rich-text-types@17.3.0': {}
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -6932,7 +6932,7 @@ snapshots:
 
   contentful-management@12.19.0:
     dependencies:
-      '@contentful/rich-text-types': 17.2.7
+      '@contentful/rich-text-types': 17.3.0
       axios: 1.20.0
       contentful-sdk-core: 10.0.0
       fast-copy: 4.1.2
@@ -6944,7 +6944,7 @@ snapshots:
 
   contentful-management@12.20.0:
     dependencies:
-      '@contentful/rich-text-types': 17.2.7
+      '@contentful/rich-text-types': 17.3.0
       axios: 1.21.1
       contentful-sdk-core: 10.0.0
       fast-copy: 4.3.1
@@ -7016,7 +7016,7 @@ snapshots:
   contentful@11.12.10:
     dependencies:
       '@contentful/content-source-maps': 0.12.3
-      '@contentful/rich-text-types': 17.2.7
+      '@contentful/rich-text-types': 17.3.0
       axios: 1.20.0
       contentful-resolve-response: 2.0.1
       contentful-sdk-core: 10.0.0
