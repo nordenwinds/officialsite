@@ -40,7 +40,7 @@ importers:
         version: 1.0.0-rc.52(@opentelemetry/api@1.9.0)
       hono:
         specifier: ^4.6.18
-        version: 4.13.24
+        version: 4.13.26
       uuid:
         specifier: ^14.0.0
         version: 14.0.3
@@ -53,10 +53,10 @@ importers:
         version: 5.20261210.1
       '@hono/swagger-ui':
         specifier: ^0.6.0
-        version: 0.6.3(hono@4.13.24)
+        version: 0.6.3(hono@4.13.26)
       '@hono/zod-openapi':
         specifier: ^1.0.0
-        version: 1.6.4(hono@4.13.24)(zod@4.6.7)
+        version: 1.6.4(hono@4.13.26)(zod@4.6.7)
       '@slack/types':
         specifier: ^3.0.0
         version: 3.4.0
@@ -2850,8 +2850,8 @@ packages:
   highlight.js@10.7.3:
     resolution: {integrity: sha512-tzcUFauisWKNHaRkN4Wjl/ZA07gENAjFl3J/c480dprkGTg5EQstgaNFqBfUqCq54kZRIEcreTsAgF/m2quD7A==}
 
-  hono@4.13.24:
-    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   hoopy@0.1.4:
@@ -5400,21 +5400,21 @@ snapshots:
     dependencies:
       '@hapi/hoek': 11.0.8
 
-  '@hono/swagger-ui@0.6.3(hono@4.13.24)':
+  '@hono/swagger-ui@0.6.3(hono@4.13.26)':
     dependencies:
-      hono: 4.13.24
+      hono: 4.13.26
 
-  '@hono/zod-openapi@1.6.4(hono@4.13.24)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.4(hono@4.13.26)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@4.13.24)(zod@4.6.7)
-      hono: 4.13.24
+      '@hono/zod-validator': 0.9.1(hono@4.13.26)(zod@4.6.7)
+      hono: 4.13.26
       openapi3-ts: 4.6.3
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@4.13.24)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.26)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.24
+      hono: 4.13.26
       zod: 4.6.7
 
   '@img/colour@1.1.0': {}
@@ -7695,7 +7695,7 @@ snapshots:
 
   highlight.js@10.7.3: {}
 
-  hono@4.13.24: {}
+  hono@4.13.26: {}
 
   hoopy@0.1.4: {}
 
