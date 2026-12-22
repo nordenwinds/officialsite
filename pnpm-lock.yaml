@@ -22,7 +22,7 @@ importers:
         version: 24.19.5
       contentful-cli:
         specifier: ^4.0.0
-        version: 4.0.19(@types/node@24.19.5)
+        version: 4.0.20(@types/node@24.19.5)
       contentful-management:
         specifier: ^11.50.1
         version: 11.76.0
@@ -1058,6 +1058,13 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
 
+  '@napi-rs/wasm-runtime@1.3.1':
+    resolution: {integrity: sha512-HwDMQm8QfcE7bkg1ufyYB6N+cQ6weleHcU7WDwqviUmO5NLdxQCVd+TSXuLuor5moiGiH74mYsJUNhyI21wjzQ==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
+    peerDependencies:
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
+
   '@nodable/entities@3.1.0':
     resolution: {integrity: sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ==}
 
@@ -1320,8 +1327,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-x64-gnu@5.1.0':
-    resolution: {integrity: sha512-tdpmCy4TwMZNqkl5bJw22/u2sUJmJcrKA8wprdnt3YhTpiOPkKQB+s3oIWbCBB3KI6m9y3xIo5ZcHpAoMe0obQ==}
+  '@rollup/rollup-linux-x64-gnu@5.2.1':
+    resolution: {integrity: sha512-Ii01pEVTu5X2AJWm0a4X0GGZbpPPfr9qbkTs1ibNoWrLXxZ0lSuuSBQzy3pXsZBjIdIRed/g3pb+g0Akp8aVPg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
@@ -1506,6 +1513,9 @@ packages:
 
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
+
+  '@tybys/wasm-util@0.11.3':
+    resolution: {integrity: sha512-XH2aTATkLWMdOSvCl33Ntplqo75WQThGtsY1Qo7Fw7tMVh4HimC06fVYlZnErRZbBUNvmK5caxo3CZJxyHTsiQ==}
 
   '@types/debug@4.1.12':
     resolution: {integrity: sha512-vIChWdVG3LG1SMxEvI/AK+FWJthlrqlTu7fbrlywTkkaONwk/UAGaULXRlf8vkzFBLVm0zkMdCquhL5aOjhXPQ==}
@@ -1693,6 +1703,10 @@ packages:
   '@ungap/structured-clone@1.3.0':
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
     deprecated: Potential CWE-502 - Update to 1.3.1 or higher
+
+  '@vercel/detect-agent@1.2.8':
+    resolution: {integrity: sha512-UWwp3rThh2jY0vHU+acV/VlgypTiujhyhWB+O2wKJXHT+5JDqYid41wwX7Vm4zyy18UChNGkd3auMHCztXWktg==}
+    engines: {node: '>=14'}
 
   '@vercel/stega@1.1.0':
     resolution: {integrity: sha512-DFOm3Gk78nKDkppQEG5aj8Wj8R8hPKu/xrz4Rtp0AfiaNbZNCoJbxn7VI6iMxqhGeLdUDy/8mTuTWMz/izAtPA==}
@@ -1936,8 +1950,8 @@ packages:
   axios@1.20.0:
     resolution: {integrity: sha512-r8aOh8j9cGKpgQAqpzrUHnSIc6a59Y3Xf/cv8sy1DrHCkZHzQGEuoq1tARk6qSyDdtQGSDgpb9kFlruzPvrgwg==}
 
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   axobject-query@4.1.0:
     resolution: {integrity: sha512-qIj0G9wZbMGNLjLmg1PT6v2mE9AH2zlnADJD/2tC6E00hgmhUOfEB6greHPAfLRSufHqROIUTkw6E+M3lH0PTQ==}
@@ -2228,8 +2242,8 @@ packages:
     resolution: {integrity: sha512-+4V4S9tYFOJ5TnF00hk2ln/knJvPNwpqqxgmO23fc9foN1LcOhs0WC1Ime77mPjF/vT2xawRIN9GAaQ/Fklxxg==}
     engines: {node: '>=22'}
 
-  contentful-cli@4.0.19:
-    resolution: {integrity: sha512-JrN5k+CmHkH9Fo/8s0Qu/xinmB+LlgWNIufJ3yy8+ir9PRIdLuTvJNK3UgLD23XHoPtZOn6gp5OxL8/rtYrUWg==}
+  contentful-cli@4.0.20:
+    resolution: {integrity: sha512-LNw3/SEGTcgGv0qbkBH3SS1p1doMtbolfSo/ABYxy6Ilq8bqrO4nMhEnFY7BINTf6MeoZbz8GOFKIa5SuA3AJw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2631,8 +2645,8 @@ packages:
       picomatch:
         optional: true
 
-  figlet@1.13.0:
-    resolution: {integrity: sha512-gtv594/YXiGqBNyxnz7OcJkFwJ8VHv8nKPQpg6lKNvkAj3tBVI5rP+sapaTQ96EsBl063MNZMGwCjB80ymcnXA==}
+  figlet@1.13.1:
+    resolution: {integrity: sha512-phF8skzn6b5jMUtb9Tj1gtEyxUpyaVn5sN09NQbz1wmwDczKLPYplaMwzFk5RIhs18zHHWwob6VqAh4Q5OXKQg==}
     engines: {node: '>= 17.0.0'}
     hasBin: true
 
@@ -2777,8 +2791,8 @@ packages:
     resolution: {integrity: sha512-RwMTC61u7hrG3ZJMkZQOK4JLJrKS8QtoTii63EmWvFXHqycY9FObBJQCbsLxSO8kjKhWE5kV1GC+Vb1g3RI0Zg==}
     engines: {node: '>=18'}
 
-  globals@17.15.0:
-    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   gopd@1.2.0:
@@ -5157,7 +5171,7 @@ snapshots:
     dependencies:
       '@emnapi/core': 1.11.1
       '@emnapi/runtime': 1.11.1
-      '@napi-rs/wasm-runtime': 1.3.0(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)
+      '@napi-rs/wasm-runtime': 1.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)
     optional: true
 
   '@bruits/satteri-wasm32-wasi@0.11.7':
@@ -5629,6 +5643,13 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
+  '@napi-rs/wasm-runtime@1.3.1(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)':
+    dependencies:
+      '@emnapi/core': 1.11.1
+      '@emnapi/runtime': 1.11.1
+      '@tybys/wasm-util': 0.11.3
+    optional: true
+
   '@nodable/entities@3.1.0': {}
 
   '@oclif/core@4.10.4':
@@ -5859,7 +5880,7 @@ snapshots:
   '@rollup/rollup-linux-x64-gnu@4.63.3':
     optional: true
 
-  '@rollup/rollup-linux-x64-gnu@5.1.0':
+  '@rollup/rollup-linux-x64-gnu@5.2.1':
     optional: true
 
   '@samverschueren/stream-to-observable@0.3.1(rxjs@6.6.7)':
@@ -6028,6 +6049,9 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
+  '@tybys/wasm-util@0.11.3':
+    optional: true
+
   '@types/debug@4.1.12':
     dependencies:
       '@types/ms': 2.1.0
@@ -6155,6 +6179,8 @@ snapshots:
     optional: true
 
   '@ungap/structured-clone@1.3.0': {}
+
+  '@vercel/detect-agent@1.2.8': {}
 
   '@vercel/stega@1.1.0': {}
 
@@ -6440,9 +6466,9 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios-retry@4.5.0(axios@1.22.0):
+  axios-retry@4.5.0(axios@1.23.0):
     dependencies:
-      axios: 1.22.0
+      axios: 1.23.0
       is-retry-allowed: 2.2.0
 
   axios@1.15.2:
@@ -6473,7 +6499,7 @@ snapshots:
       - debug
       - supports-color
 
-  axios@1.22.0:
+  axios@1.23.0:
     dependencies:
       follow-redirects: 1.16.3
       form-data: 4.0.7
@@ -6806,9 +6832,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  contentful-cli@4.0.19(@types/node@24.19.5):
+  contentful-cli@4.0.20(@types/node@24.19.5):
     dependencies:
       '@contentful/app-action-utils': 1.4.1
+      '@vercel/detect-agent': 1.2.8
       ast-types: 0.16.3
       bluebird: 3.7.2
       boxen: 5.1.2
@@ -6825,7 +6852,7 @@ snapshots:
       contentful-migration: 5.1.1(@types/node@24.19.5)
       emojic: 1.1.20
       execa: 5.1.1
-      figlet: 1.13.0
+      figlet: 1.13.1
       find-up: 5.0.0
       https-proxy-agent: 7.0.6(supports-color@10.2.2)
       inquirer: 8.2.7(@types/node@24.19.5)
@@ -6884,8 +6911,8 @@ snapshots:
 
   contentful-export@8.5.2:
     dependencies:
-      axios: 1.22.0
-      axios-retry: 4.5.0(axios@1.22.0)
+      axios: 1.23.0
+      axios-retry: 4.5.0(axios@1.23.0)
       bfj: 9.1.5
       bluebird: 3.7.2
       cli-table3: 0.6.5
@@ -6953,10 +6980,10 @@ snapshots:
   contentful-management@12.21.3:
     dependencies:
       '@contentful/rich-text-types': 17.3.0
-      axios: 1.22.0
+      axios: 1.23.0
       contentful-sdk-core: 10.0.1
       fast-copy: 4.3.6
-      globals: 17.15.0
+      globals: 17.15.1
       process: 0.11.10
     transitivePeerDependencies:
       - debug
@@ -7019,7 +7046,7 @@ snapshots:
       process: 0.11.10
       qs: 6.17.2
     optionalDependencies:
-      '@rollup/rollup-linux-x64-gnu': 5.1.0
+      '@rollup/rollup-linux-x64-gnu': 5.2.1
 
   contentful-sdk-core@9.4.5:
     dependencies:
@@ -7048,7 +7075,7 @@ snapshots:
     dependencies:
       '@contentful/content-source-maps': 0.12.3
       '@contentful/rich-text-types': 17.3.0
-      axios: 1.22.0
+      axios: 1.23.0
       contentful-resolve-response: 2.0.1
       contentful-sdk-core: 10.0.1
       json-stringify-safe: 5.0.1
@@ -7406,7 +7433,7 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
-  figlet@1.13.0:
+  figlet@1.13.1:
     dependencies:
       commander: 14.0.3
 
@@ -7539,7 +7566,7 @@ snapshots:
 
   globals@17.13.0: {}
 
-  globals@17.15.0: {}
+  globals@17.15.1: {}
 
   gopd@1.2.0: {}
 
