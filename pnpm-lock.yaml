@@ -59,7 +59,7 @@ importers:
         version: 1.6.4(hono@4.13.27)(zod@4.6.7)
       '@slack/types':
         specifier: ^3.0.0
-        version: 3.4.0
+        version: 3.5.0
       '@slack/webhook':
         specifier: ^7.0.4
         version: 7.2.0
@@ -1387,8 +1387,8 @@ packages:
     resolution: {integrity: sha512-sZ9lIgJhPX2qft/tKWiklFlc0o1FWeI7QtciZJfW1+ErH1eGGHvOZ8e73sleTCFEFJp1q/R0WeS8Oa7AsiDprg==}
     engines: {node: '>= 12.13.0', npm: '>= 6.12.0'}
 
-  '@slack/types@3.4.0':
-    resolution: {integrity: sha512-DAsNSfq7lroDZtzouHvRdr+X+j92bDAXdaHPlF+aw/+JVZdWeoGUntSXnvIbc3xZwTj9yjMvmrV5bbeRdZWmHg==}
+  '@slack/types@3.5.0':
+    resolution: {integrity: sha512-Lrv9kU0D32U6H786tZv1kEEQNHPmcuztPUM6KsFHKdfVT7mLsUIrLYZ2DPk5DuYRLJfWe93jVoCGWO8EyP6U9Q==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
   '@slack/webhook@7.2.0':
@@ -5919,7 +5919,7 @@ snapshots:
 
   '@slack/types@2.22.0': {}
 
-  '@slack/types@3.4.0': {}
+  '@slack/types@3.5.0': {}
 
   '@slack/webhook@7.2.0':
     dependencies:
