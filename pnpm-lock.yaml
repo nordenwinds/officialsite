@@ -56,7 +56,7 @@ importers:
         version: 0.6.4(hono@4.13.27)
       '@hono/zod-openapi':
         specifier: ^1.0.0
-        version: 1.6.4(hono@4.13.27)(zod@4.6.7)
+        version: 1.6.5(hono@4.13.27)(zod@4.6.7)
       '@slack/types':
         specifier: ^3.0.0
         version: 3.6.0
@@ -130,8 +130,8 @@ importers:
 
 packages:
 
-  '@asteasolutions/zod-to-openapi@9.1.0':
-    resolution: {integrity: sha512-pLMeRgRYS7/vZIgAAkOe2P6+XGTifR1MT9pqDoxZ11EmcJJ+DPmdPqLN8ZZF4U8R9KHCCQCS9c2wtuE8wSrfkw==}
+  '@asteasolutions/zod-to-openapi@9.3.0':
+    resolution: {integrity: sha512-QjzeCHSiA2BXFtm/bO0260E+Pq/TaeyAm/fHBcE+tmrvRDjTjcGx5mWr62AJk/LMmfVKA9IahjzDTplRpUWZFA==}
     peerDependencies:
       zod: ^4.0.0
 
@@ -833,15 +833,15 @@ packages:
     peerDependencies:
       hono: '>=4.0.0'
 
-  '@hono/zod-openapi@1.6.4':
-    resolution: {integrity: sha512-lovYu5WjAAKLZA+wuTfEqQUpdLJK5TSlBQoQmNscoUd+Z0W1jf9cBBtS839oA/KXhLrUKQ/DN+70U5t20slzmw==}
+  '@hono/zod-openapi@1.6.5':
+    resolution: {integrity: sha512-Yj8QSuo8YLVKPLg5gGvPXcLZPH9Sy26GAzbeYkaDJSt3TWGJ7kSpVwPXvU4tjDj/2ZjlejKdUUzJbGdiBxr48A==}
     engines: {node: '>=16.0.0'}
     peerDependencies:
       hono: '>=4.10.0'
       zod: ^4.0.0
 
-  '@hono/zod-validator@0.9.1':
-    resolution: {integrity: sha512-iiv6w0qrIc0arfvCtUqBWsvl4fXjzaTcQcCJTTtCnkawF9HHGE+KjEl0ox3gQJ6rKZEgE3mLExlQCF72M+mNuw==}
+  '@hono/zod-validator@0.9.3':
+    resolution: {integrity: sha512-QSFMEU++rM9Y8RYI1KWR7kvHEgC/uIRHsVDYijJ8I1VIyCz9H4nv/x6gC05WhYJeJ5340cgbS9HqD/cpxBv13Q==}
     peerDependencies:
       hono: '>=4.11.2'
       zod: ^3.25.0 || ^4.0.0
@@ -4797,7 +4797,7 @@ packages:
 
 snapshots:
 
-  '@asteasolutions/zod-to-openapi@9.1.0(zod@4.6.7)':
+  '@asteasolutions/zod-to-openapi@9.3.0(zod@4.6.7)':
     dependencies:
       openapi3-ts: 4.6.3
       zod: 4.6.7
@@ -5411,15 +5411,15 @@ snapshots:
     dependencies:
       hono: 4.13.27
 
-  '@hono/zod-openapi@1.6.4(hono@4.13.27)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.5(hono@4.13.27)(zod@4.6.7)':
     dependencies:
-      '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@4.13.27)(zod@4.6.7)
+      '@asteasolutions/zod-to-openapi': 9.3.0(zod@4.6.7)
+      '@hono/zod-validator': 0.9.3(hono@4.13.27)(zod@4.6.7)
       hono: 4.13.27
       openapi3-ts: 4.6.3
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@4.13.27)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.3(hono@4.13.27)(zod@4.6.7)':
     dependencies:
       hono: 4.13.27
       zod: 4.6.7
