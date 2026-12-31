@@ -53,7 +53,7 @@ importers:
         version: 5.20261217.1
       '@hono/swagger-ui':
         specifier: ^0.6.0
-        version: 0.6.4(hono@4.13.28)
+        version: 0.6.5(hono@4.13.28)
       '@hono/zod-openapi':
         specifier: ^1.0.0
         version: 1.6.5(hono@4.13.28)(zod@4.6.7)
@@ -825,8 +825,8 @@ packages:
   '@hapi/topo@6.0.2':
     resolution: {integrity: sha512-KR3rD5inZbGMrHmgPxsJ9dbi6zEK+C3ZwUwTa+eMwWLz7oijWUTWD2pMSNNYJAU6Qq+65NkxXjqHr/7LM2Xkqg==}
 
-  '@hono/swagger-ui@0.6.4':
-    resolution: {integrity: sha512-D55jfiN3+RB9PrmOxMfKKQX+ThbRFzu91eeeRDIBV11qiBG/WFO3XpgxgeSpXGUdRfDQBn56lb5EYuBclfNIgQ==}
+  '@hono/swagger-ui@0.6.5':
+    resolution: {integrity: sha512-2zTQSYn68kMs4kHRe6JgjwOIQ5aw2LEp8ceomQIM20CMb9vcgqh3mbz2Y3B9bu7qRoYGXN3pJ0SZTJNaWfacbw==}
     peerDependencies:
       hono: '>=4.0.0'
 
@@ -3572,6 +3572,7 @@ packages:
 
   openapi-typescript@7.13.0:
     resolution: {integrity: sha512-EFP392gcqXS7ntPvbhBzbF8TyBA+baIYEm791Hy5YkjDYKTnk/Tn5OQeKm5BIZvJihpp8Zzr4hzx0Irde1LNGQ==}
+    deprecated: openapi-typescript is in maintenance mode, and will not be getting any new updates or security fixes. please move to an alternative package.
     hasBin: true
     peerDependencies:
       typescript: ^5.x
@@ -5341,7 +5342,7 @@ snapshots:
     dependencies:
       '@hapi/hoek': 11.0.8
 
-  '@hono/swagger-ui@0.6.4(hono@4.13.28)':
+  '@hono/swagger-ui@0.6.5(hono@4.13.28)':
     dependencies:
       hono: 4.13.28
 
